@@ -2,4 +2,4 @@
 ## Hola mundo
 
 ###Par amas informacion.
-[Escribame aqui](Contatco)
+[Escribame aqui](Contacto)
